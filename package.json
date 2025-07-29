@@ -35,7 +35,7 @@
     "js-optional": "^1.0.4",
     "superagent": "^7.0.2",
     "typescript-ioc": "^3.2.2",
-    "z-schema": "^5.0.2"
+    "z-schema": "^6.0.2"
   },
   "devDependencies": {
     "@types/event-stream": "^4.0.0",
